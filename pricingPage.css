@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+body{
+    background-color: rgb(246, 248, 254);
+    font-family: "Montserrat", sans-serif;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    margin: auto;
+    padding:1.5rem;
+    padding-top:4.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:3rem;
+    color: hsl(233, 13%, 49%);
+    font-weight: 700;
+    background: url("./assets/bg-top.svg") no-repeat top right -200px;
+}
+.price-heading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:3rem;
+}
+.heading{
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+}
+.toggle{
+    color:hsl(234, 14%, 74%);
+    font-size: 15px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:1rem;
+}
+.toggleButtonContainer{
+    height: 2rem;
+    width: 3.5rem;
+    background: linear-gradient(to right, hsl(236, 72%, 79%) , hsl(237, 63%, 64%));
+    border-radius: 3rem;
+    display: flex;
+    align-items: center;
+}
+.toggleButtonContainer input{
+    display: none;
+}
+.toggleButtonContainer:has(input:checked){
+    justify-content: end;
+}
+.toggleButtonContainer:hover{
+    background:#c7c9f2;
+}
+.toggleButton{
+    height: 1.6rem;
+    width: 1.6rem;
+    background-color: white;
+    border-radius: 50%;
+    margin:4px;
+}
+.cards{
+    /* min-width: 900px; */
+    display: flex;
+    width: 100%;    
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+    margin:auto;
+}
+.card{
+    max-width: 350px;
+    width: 100%;
+    /* max-width: 320; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:1rem 0;
+    border-radius: 9px;
+    padding: 2rem;
+    font-weight: 700;
+    background-color: white;
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 0px 16px;
+    font-size:15px;
+    /* border:2px solid black; */
+}
+.card-name{
+    font-size: 1.2rem;
+}
+.perks{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* padding-top: 1rem;
+    padding-bottom: 1rem; */
+    margin: 1rem;
+    /* gap:1rem; */
+    /* border:2px solid black; */
+}
+.perks1{
+    width: 100%;
+    border-top:1px solid hsl(234, 14%, 74%);
+    text-align: center;
+    padding-top:1rem;
+    padding-bottom:1rem;
+}
+.perks2{
+    width: 100%;
+    border-top:1px solid hsl(234, 14%, 74%);
+    text-align: center;
+    padding-top:1rem;
+    padding-bottom:1rem;
+}
+.perks3{
+    width: 100%;
+    border-top:1px solid hsl(234, 14%, 74%);
+    border-bottom:1px solid hsl(234, 14%, 74%);
+    text-align: center;
+    padding-top:1rem;
+    padding-bottom:1rem;
+}
+.price-content{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:2px;
+}
+.dollar{
+    font-size: 2rem;
+    color:hsl(232, 13%, 33%)
+
+}
+.price{
+    font-size: 4rem;
+    font-weight: 700;
+    color:hsl(232, 13%, 33%)
+}
+.pr{
+    color:white;
+}
+.learn-more{
+    color:white;
+    height: 2.7rem;
+    width: 100%;
+    background: linear-gradient(to right, hsl(236, 72%, 79%) , hsl(237, 63%, 64%)) ;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:0.2rem;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+.learn-more:hover{
+    background: white;
+    border:1px solid  hsl(237, 63%, 64%);
+    color: hsl(237, 63%, 64%);
+}
+.Professional {
+    background: linear-gradient(to bottom, hsl(236, 72%, 79%) , hsl(237, 63%, 64%)) ;
+    color:white;
+    /* padding:3rem; */
+}
+.learn-more-p{
+    background-color: white;
+    height: 2.7rem;
+    width: 100%;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:0.2rem;
+    color: hsl(237, 63%, 64%);
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+.learn-more-p:hover{
+    background: transparent;
+    border:1px solid white;
+    color:white;
+}
+@media  (min-width:1024px){
+    .cards{
+        flex-direction: row;
+        gap:0rem;
+        margin-top:0rem;
+    }
+    .Professional{
+        padding:4rem;
+    }
+
+    .learn-more-p{
+    
+    
+    width: 130%;
+    
+}
+    main{
+        min-height: 100vh;
+        /* flex-wrap: wrap; */
+        background: url("./assets/bg-top.svg") no-repeat top right,
+             url('./assets/bg-bottom.svg') no-repeat bottom left;
+    }
+}
