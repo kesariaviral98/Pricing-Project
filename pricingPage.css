@@ -164,16 +164,26 @@ main{
     font-size: 15px;
     letter-spacing: 1px;
 }
-.learn-more:hover{
-    background: white;
-    border:1px solid  hsl(237, 63%, 64%);
-    color: hsl(237, 63%, 64%);
-}
+
 .Professional {
     background: linear-gradient(to bottom, hsl(236, 72%, 79%) , hsl(237, 63%, 64%)) ;
     color:white;
     /* padding:3rem; */
 }
+
+.Professional .perks1{
+    border-top:1px solid hsl(0, 0%, 100%);
+}
+
+.Professional .perks2{
+    border-top:1px solid hsl(0, 0%, 100%);
+}
+
+.Professional .perks3{
+    border-top:1px solid hsl(0, 0%, 100%);
+    border-bottom:1px solid hsl(0, 0%, 100%);
+}
+
 .learn-more-p{
     background-color: white;
     height: 2.7rem;
@@ -187,11 +197,7 @@ main{
     font-size: 15px;
     letter-spacing: 1px;
 }
-.learn-more-p:hover{
-    background: transparent;
-    border:1px solid white;
-    color:white;
-}
+
 @media  (min-width:1024px){
     .cards{
         flex-direction: row;
@@ -208,6 +214,10 @@ main{
     width: 130%;
     
 }
+.Professional .perks{
+    width: 130%;
+}
+
     main{
         min-height: 100vh;
         /* flex-wrap: wrap; */
